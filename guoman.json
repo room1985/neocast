@@ -933,26 +933,6 @@
         "is_nsfw": true
       },
       {
-        "id": 10148148,
-        "name": "SUMMER ～田舎の性活～",
-        "name_cn": "SUMMER ～田舎の性活～",
-        "images": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx148148-vxVvdujEBy1C.jpg",
-          "common": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx148148-vxVvdujEBy1C.jpg"
-        },
-        "rating": {
-          "score": 6.1
-        },
-        "eps": 0,
-        "air_weekday": 5,
-        "source": "anilist",
-        "bgm_matched": false,
-        "pub_index": "",
-        "pub_time": "",
-        "bilibili_season_id": 0,
-        "is_nsfw": true
-      },
-      {
         "id": 10196722,
         "name": "レイカは華麗な僕の女王 THE ANIMATION",
         "name_cn": "レイカは華麗な僕の女王 THE ANIMATION",
@@ -2578,6 +2558,26 @@
           "score": 7.2
         },
         "eps": 7,
+        "air_weekday": 7,
+        "source": "bilibili",
+        "bgm_matched": true,
+        "pub_index": "",
+        "pub_time": "",
+        "bilibili_season_id": 0,
+        "is_nsfw": false
+      },
+      {
+        "id": 576968,
+        "name": "斗破苍穹剧场版 双帝之战",
+        "name_cn": "斗破苍穹剧场版 双帝之战",
+        "images": {
+          "large": "https://lain.bgm.tv/pic/cover/l/db/6b/576968_s0ddA.jpg",
+          "common": "https://lain.bgm.tv/r/400/pic/cover/l/db/6b/576968_s0ddA.jpg"
+        },
+        "rating": {
+          "score": 5.1
+        },
+        "eps": 1,
         "air_weekday": 7,
         "source": "bilibili",
         "bgm_matched": true,
