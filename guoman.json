@@ -246,26 +246,6 @@
     },
     "items": [
       {
-        "id": 665620,
-        "name": "雪王来了！",
-        "name_cn": "雪王来了！",
-        "images": {
-          "large": "http://lain.bgm.tv/pic/cover/l/96/78/665620_5NGRr.jpg",
-          "common": "http://lain.bgm.tv/pic/cover/c/96/78/665620_5NGRr.jpg"
-        },
-        "rating": {
-          "score": 5
-        },
-        "eps": 40,
-        "air_weekday": 4,
-        "source": "bilibili",
-        "bgm_matched": true,
-        "pub_index": "第34话",
-        "pub_time": "11:00",
-        "bilibili_season_id": 283870,
-        "is_nsfw": false
-      },
-      {
         "id": 423036,
         "name": "中国奇谭 第二季",
         "name_cn": "",
@@ -513,6 +493,26 @@
         "is_nsfw": false
       },
       {
+        "id": 665620,
+        "name": "雪王来了！",
+        "name_cn": "雪王来了！",
+        "images": {
+          "large": "http://lain.bgm.tv/pic/cover/l/96/78/665620_5NGRr.jpg",
+          "common": "http://lain.bgm.tv/pic/cover/c/96/78/665620_5NGRr.jpg"
+        },
+        "rating": {
+          "score": 5
+        },
+        "eps": 40,
+        "air_weekday": 5,
+        "source": "bilibili",
+        "bgm_matched": true,
+        "pub_index": "第35话",
+        "pub_time": "11:00",
+        "bilibili_season_id": 283870,
+        "is_nsfw": false
+      },
+      {
         "id": 13603,
         "name": "罗小黑战记",
         "name_cn": "罗小黑战记",
@@ -581,7 +581,7 @@
           "common": "https://lain.bgm.tv/r/400/pic/cover/l/86/cd/593863_7u0XX.jpg"
         },
         "rating": {
-          "score": 7.8
+          "score": 7.7
         },
         "eps": 6,
         "air_weekday": 5,
@@ -1233,26 +1233,6 @@
         "is_nsfw": true
       },
       {
-        "id": 10183742,
-        "name": "亜人がお好きなんですね♡",
-        "name_cn": "亜人がお好きなんですね♡",
-        "images": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx183742-WOUbrnj69mhF.png",
-          "common": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx183742-WOUbrnj69mhF.png"
-        },
-        "rating": {
-          "score": 6.1
-        },
-        "eps": 0,
-        "air_weekday": 5,
-        "source": "anilist",
-        "bgm_matched": false,
-        "pub_index": "",
-        "pub_time": "",
-        "bilibili_season_id": 0,
-        "is_nsfw": true
-      },
-      {
         "id": 10203367,
         "name": "もう一度、してみたい。",
         "name_cn": "もう一度、してみたい。",
@@ -1273,6 +1253,26 @@
         "is_nsfw": true
       },
       {
+        "id": 10183742,
+        "name": "亜人がお好きなんですね♡",
+        "name_cn": "亜人がお好きなんですね♡",
+        "images": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx183742-WOUbrnj69mhF.png",
+          "common": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx183742-WOUbrnj69mhF.png"
+        },
+        "rating": {
+          "score": 6.1
+        },
+        "eps": 0,
+        "air_weekday": 5,
+        "source": "anilist",
+        "bgm_matched": false,
+        "pub_index": "",
+        "pub_time": "",
+        "bilibili_season_id": 0,
+        "is_nsfw": true
+      },
+      {
         "id": 10174181,
         "name": "サキュバス★コネクト！",
         "name_cn": "サキュバス★コネクト！",
@@ -1282,6 +1282,26 @@
         },
         "rating": {
           "score": 5.7
+        },
+        "eps": 0,
+        "air_weekday": 5,
+        "source": "anilist",
+        "bgm_matched": false,
+        "pub_index": "",
+        "pub_time": "",
+        "bilibili_season_id": 0,
+        "is_nsfw": true
+      },
+      {
+        "id": 10209981,
+        "name": "はーとまーく多め。",
+        "name_cn": "はーとまーく多め。",
+        "images": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209981-rXlkRNX1unMb.png",
+          "common": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx209981-rXlkRNX1unMb.png"
+        },
+        "rating": {
+          "score": 7.0
         },
         "eps": 0,
         "air_weekday": 5,
@@ -1322,26 +1342,6 @@
         },
         "rating": {
           "score": 5.7
-        },
-        "eps": 0,
-        "air_weekday": 5,
-        "source": "anilist",
-        "bgm_matched": false,
-        "pub_index": "",
-        "pub_time": "",
-        "bilibili_season_id": 0,
-        "is_nsfw": true
-      },
-      {
-        "id": 10209981,
-        "name": "はーとまーく多め。",
-        "name_cn": "はーとまーく多め。",
-        "images": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209981-rXlkRNX1unMb.png",
-          "common": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx209981-rXlkRNX1unMb.png"
-        },
-        "rating": {
-          "score": 7.0
         },
         "eps": 0,
         "air_weekday": 5,
@@ -1773,15 +1773,15 @@
         "is_nsfw": true
       },
       {
-        "id": 10211338,
-        "name": "ハーレム島へようこそ！",
-        "name_cn": "ハーレム島へようこそ！",
+        "id": 10213732,
+        "name": "無自覚な幼馴染と興味本位でヤってみたら THE ANIMATION",
+        "name_cn": "無自覚な幼馴染と興味本位でヤってみたら THE ANIMATION",
         "images": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx211338-If49uIjNKPgt.png",
-          "common": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx211338-If49uIjNKPgt.png"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213732-pPypc7kubQJ3.png",
+          "common": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx213732-pPypc7kubQJ3.png"
         },
         "rating": {
-          "score": 5.6
+          "score": 6.9
         },
         "eps": 0,
         "air_weekday": 5,
@@ -1793,15 +1793,15 @@
         "is_nsfw": true
       },
       {
-        "id": 10213732,
-        "name": "無自覚な幼馴染と興味本位でヤってみたら THE ANIMATION",
-        "name_cn": "無自覚な幼馴染と興味本位でヤってみたら THE ANIMATION",
+        "id": 10211338,
+        "name": "ハーレム島へようこそ！",
+        "name_cn": "ハーレム島へようこそ！",
         "images": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213732-pPypc7kubQJ3.png",
-          "common": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx213732-pPypc7kubQJ3.png"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx211338-If49uIjNKPgt.png",
+          "common": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx211338-If49uIjNKPgt.png"
         },
         "rating": {
-          "score": 6.9
+          "score": 5.6
         },
         "eps": 0,
         "air_weekday": 5,
@@ -2221,27 +2221,7 @@
           "common": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx214551-uDaf7UPVxN2v.jpg"
         },
         "rating": {
-          "score": 5.5
-        },
-        "eps": 0,
-        "air_weekday": 5,
-        "source": "anilist",
-        "bgm_matched": false,
-        "pub_index": "",
-        "pub_time": "",
-        "bilibili_season_id": 0,
-        "is_nsfw": true
-      },
-      {
-        "id": 10208264,
-        "name": "霧中ノ塔",
-        "name_cn": "霧中ノ塔",
-        "images": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx208264-suCmiuMBZfBy.png",
-          "common": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx208264-suCmiuMBZfBy.png"
-        },
-        "rating": {
-          "score": 5.0
+          "score": 5.6
         },
         "eps": 0,
         "air_weekday": 5,
@@ -2273,6 +2253,26 @@
         "is_nsfw": true
       },
       {
+        "id": 10208264,
+        "name": "霧中ノ塔",
+        "name_cn": "霧中ノ塔",
+        "images": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx208264-suCmiuMBZfBy.png",
+          "common": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx208264-suCmiuMBZfBy.png"
+        },
+        "rating": {
+          "score": 5.0
+        },
+        "eps": 0,
+        "air_weekday": 5,
+        "source": "anilist",
+        "bgm_matched": false,
+        "pub_index": "",
+        "pub_time": "",
+        "bilibili_season_id": 0,
+        "is_nsfw": true
+      },
+      {
         "id": 10212575,
         "name": "サレ妻は奪われたい",
         "name_cn": "サレ妻は奪われたい",
@@ -2281,7 +2281,7 @@
           "common": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx212575-92x6aBTN9JCL.png"
         },
         "rating": {
-          "score": 5.8
+          "score": 5.9
         },
         "eps": 0,
         "air_weekday": 5,
@@ -2558,26 +2558,6 @@
           "score": 7.2
         },
         "eps": 7,
-        "air_weekday": 7,
-        "source": "bilibili",
-        "bgm_matched": true,
-        "pub_index": "",
-        "pub_time": "",
-        "bilibili_season_id": 0,
-        "is_nsfw": false
-      },
-      {
-        "id": 576968,
-        "name": "斗破苍穹剧场版 双帝之战",
-        "name_cn": "斗破苍穹剧场版 双帝之战",
-        "images": {
-          "large": "https://lain.bgm.tv/pic/cover/l/db/6b/576968_s0ddA.jpg",
-          "common": "https://lain.bgm.tv/r/400/pic/cover/l/db/6b/576968_s0ddA.jpg"
-        },
-        "rating": {
-          "score": 5.1
-        },
-        "eps": 1,
         "air_weekday": 7,
         "source": "bilibili",
         "bgm_matched": true,
