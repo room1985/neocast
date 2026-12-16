@@ -33,7 +33,7 @@
           "common": "https://lain.bgm.tv/r/400/pic/cover/l/19/71/630676_6v15K.jpg"
         },
         "rating": {
-          "score": 6.6
+          "score": 6.5
         },
         "eps": 52,
         "air_weekday": 1,
@@ -187,7 +187,7 @@
           "common": "https://lain.bgm.tv/r/400/pic/cover/l/ba/b7/637591_1F43i.jpg"
         },
         "rating": {
-          "score": 6.3
+          "score": 6.4
         },
         "eps": 52,
         "air_weekday": 3,
@@ -2294,29 +2294,9 @@
         "air_weekday": 6,
         "source": "bilibili",
         "bgm_matched": true,
-        "pub_index": "第204话",
+        "pub_index": "第205话",
         "pub_time": "11:00",
         "bilibili_season_id": 28747,
-        "is_nsfw": false
-      },
-      {
-        "id": 565411,
-        "name": "我是不白吃",
-        "name_cn": "我是不白吃",
-        "images": {
-          "large": "http://lain.bgm.tv/pic/cover/l/3d/fe/565411_sch55.jpg",
-          "common": "http://lain.bgm.tv/pic/cover/c/3d/fe/565411_sch55.jpg"
-        },
-        "rating": {
-          "score": 0
-        },
-        "eps": 0,
-        "air_weekday": 6,
-        "source": "bilibili",
-        "bgm_matched": true,
-        "pub_index": "第1114话",
-        "pub_time": "19:00",
-        "bilibili_season_id": 34149,
         "is_nsfw": false
       },
       {
@@ -2408,7 +2388,7 @@
           "common": "https://lain.bgm.tv/r/400/pic/cover/l/75/3c/577190_sSD00.jpg"
         },
         "rating": {
-          "score": 6.3
+          "score": 6.4
         },
         "eps": 1,
         "air_weekday": 6,
@@ -2555,7 +2535,7 @@
           "common": "https://lain.bgm.tv/r/400/pic/cover/l/db/6b/576968_s0ddA.jpg"
         },
         "rating": {
-          "score": 5.1
+          "score": 5.2
         },
         "eps": 1,
         "air_weekday": 7,
@@ -2595,7 +2575,7 @@
           "common": "https://lain.bgm.tv/r/400/pic/cover/l/da/c8/712000_U6uYG.jpg"
         },
         "rating": {
-          "score": 6.3
+          "score": 6.4
         },
         "eps": 26,
         "air_weekday": 7,
