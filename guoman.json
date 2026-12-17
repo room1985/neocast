@@ -72,6 +72,26 @@
     },
     "items": [
       {
+        "id": 516426,
+        "name": "一斩苍穹",
+        "name_cn": "一斩苍穹",
+        "images": {
+          "large": "https://lain.bgm.tv/pic/cover/l/ef/2e/516426_JJUoU.jpg",
+          "common": "https://lain.bgm.tv/r/400/pic/cover/l/ef/2e/516426_JJUoU.jpg"
+        },
+        "rating": {
+          "score": 6.4
+        },
+        "eps": 26,
+        "air_weekday": 2,
+        "source": "bilibili",
+        "bgm_matched": true,
+        "pub_index": "",
+        "pub_time": "",
+        "bilibili_season_id": 0,
+        "is_nsfw": false
+      },
+      {
         "id": 608049,
         "name": "盗妖行",
         "name_cn": "",
@@ -83,26 +103,6 @@
           "score": 5.5
         },
         "eps": 60,
-        "air_weekday": 2,
-        "source": "bilibili",
-        "bgm_matched": true,
-        "pub_index": "",
-        "pub_time": "",
-        "bilibili_season_id": 0,
-        "is_nsfw": false
-      },
-      {
-        "id": 577148,
-        "name": "武神主宰 异魔篇",
-        "name_cn": "",
-        "images": {
-          "large": "https://lain.bgm.tv/pic/cover/l/5a/3a/577148_zL4d5.jpg",
-          "common": "https://lain.bgm.tv/r/400/pic/cover/l/5a/3a/577148_zL4d5.jpg"
-        },
-        "rating": {
-          "score": 5.9
-        },
-        "eps": 56,
         "air_weekday": 2,
         "source": "bilibili",
         "bgm_matched": true,
@@ -250,17 +250,17 @@
         "name": "第一序列2",
         "name_cn": "第一序列 第二季",
         "images": {
-          "large": "http://lain.bgm.tv/pic/cover/l/a5/4a/461585_69U5T.jpg",
-          "common": "http://lain.bgm.tv/pic/cover/c/a5/4a/461585_69U5T.jpg"
+          "large": "http://lain.bgm.tv/pic/cover/l/a5/4a/461585_C8yxC.jpg",
+          "common": "http://lain.bgm.tv/pic/cover/c/a5/4a/461585_C8yxC.jpg"
         },
         "rating": {
-          "score": 0
+          "score": 6
         },
         "eps": 26,
         "air_weekday": 4,
         "source": "bilibili",
         "bgm_matched": true,
-        "pub_index": "即将更新 第1话~第2话",
+        "pub_index": "第1话~第2话",
         "pub_time": "11:00",
         "bilibili_season_id": 118958,
         "is_nsfw": false
@@ -280,7 +280,7 @@
         "air_weekday": 4,
         "source": "bilibili",
         "bgm_matched": true,
-        "pub_index": "即将更新 第38话",
+        "pub_index": "第38话",
         "pub_time": "11:00",
         "bilibili_season_id": 283870,
         "is_nsfw": false
