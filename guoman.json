@@ -139,23 +139,23 @@
     },
     "items": [
       {
-        "id": 565411,
-        "name": "我是不白吃",
-        "name_cn": "我是不白吃",
+        "id": 562144,
+        "name": "三体短篇集：平行之境",
+        "name_cn": "三体短篇集：平行之境",
         "images": {
-          "large": "http://lain.bgm.tv/pic/cover/l/3d/fe/565411_sch55.jpg",
-          "common": "http://lain.bgm.tv/pic/cover/c/3d/fe/565411_sch55.jpg"
+          "large": "http://lain.bgm.tv/pic/cover/l/0e/a1/562144_67EI5.jpg",
+          "common": "http://lain.bgm.tv/pic/cover/c/0e/a1/562144_67EI5.jpg"
         },
         "rating": {
           "score": 0
         },
-        "eps": 0,
+        "eps": 6,
         "air_weekday": 3,
         "source": "bilibili",
         "bgm_matched": true,
-        "pub_index": "第1115话",
-        "pub_time": "19:00",
-        "bilibili_season_id": 34149,
+        "pub_index": "第1话~第2话",
+        "pub_time": "11:00",
+        "bilibili_season_id": 358613,
         "is_nsfw": false
       },
       {
@@ -521,7 +521,7 @@
           "common": "http://lain.bgm.tv/pic/cover/c/15/95/516076_X181q.jpg"
         },
         "rating": {
-          "score": 6.6
+          "score": 6.8
         },
         "eps": 30,
         "air_weekday": 5,
@@ -2337,6 +2337,26 @@
         "pub_index": "第205话",
         "pub_time": "11:00",
         "bilibili_season_id": 28747,
+        "is_nsfw": false
+      },
+      {
+        "id": 565411,
+        "name": "我是不白吃",
+        "name_cn": "我是不白吃",
+        "images": {
+          "large": "http://lain.bgm.tv/pic/cover/l/3d/fe/565411_sch55.jpg",
+          "common": "http://lain.bgm.tv/pic/cover/c/3d/fe/565411_sch55.jpg"
+        },
+        "rating": {
+          "score": 0
+        },
+        "eps": 0,
+        "air_weekday": 6,
+        "source": "bilibili",
+        "bgm_matched": true,
+        "pub_index": "第1116话",
+        "pub_time": "19:00",
+        "bilibili_season_id": 34149,
         "is_nsfw": false
       },
       {
