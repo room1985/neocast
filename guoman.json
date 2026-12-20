@@ -260,29 +260,9 @@
         "air_weekday": 4,
         "source": "bilibili",
         "bgm_matched": true,
-        "pub_index": "第1话~第2话",
+        "pub_index": "第3话",
         "pub_time": "11:00",
         "bilibili_season_id": 118958,
-        "is_nsfw": false
-      },
-      {
-        "id": 665620,
-        "name": "雪王来了！",
-        "name_cn": "雪王来了！",
-        "images": {
-          "large": "http://lain.bgm.tv/pic/cover/l/96/78/665620_5NGRr.jpg",
-          "common": "http://lain.bgm.tv/pic/cover/c/96/78/665620_5NGRr.jpg"
-        },
-        "rating": {
-          "score": 5
-        },
-        "eps": 40,
-        "air_weekday": 4,
-        "source": "bilibili",
-        "bgm_matched": true,
-        "pub_index": "第38话",
-        "pub_time": "11:00",
-        "bilibili_season_id": 283870,
         "is_nsfw": false
       },
       {
@@ -521,7 +501,7 @@
           "common": "http://lain.bgm.tv/pic/cover/c/15/95/516076_X181q.jpg"
         },
         "rating": {
-          "score": 6.8
+          "score": 6.7
         },
         "eps": 30,
         "air_weekday": 5,
@@ -530,6 +510,26 @@
         "pub_index": "第3话",
         "pub_time": "11:00",
         "bilibili_season_id": 119021,
+        "is_nsfw": false
+      },
+      {
+        "id": 665620,
+        "name": "雪王来了！",
+        "name_cn": "雪王来了！",
+        "images": {
+          "large": "http://lain.bgm.tv/pic/cover/l/96/78/665620_5NGRr.jpg",
+          "common": "http://lain.bgm.tv/pic/cover/c/96/78/665620_5NGRr.jpg"
+        },
+        "rating": {
+          "score": 5
+        },
+        "eps": 40,
+        "air_weekday": 5,
+        "source": "bilibili",
+        "bgm_matched": true,
+        "pub_index": "第39话~第40话",
+        "pub_time": "11:00",
+        "bilibili_season_id": 283870,
         "is_nsfw": false
       },
       {
