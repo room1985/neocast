@@ -13,7 +13,7 @@
           "common": "https://lain.bgm.tv/r/400/pic/cover/l/1f/91/250224_7ZUS7.jpg"
         },
         "rating": {
-          "score": 7.3
+          "score": 7.2
         },
         "eps": 8,
         "air_weekday": 1,
@@ -36,26 +36,6 @@
           "score": 6.5
         },
         "eps": 52,
-        "air_weekday": 1,
-        "source": "bilibili",
-        "bgm_matched": true,
-        "pub_index": "",
-        "pub_time": "",
-        "bilibili_season_id": 0,
-        "is_nsfw": false
-      },
-      {
-        "id": 405232,
-        "name": "大道独行之蝶龙变",
-        "name_cn": "大道独行之蝶龙变",
-        "images": {
-          "large": "https://lain.bgm.tv/pic/cover/l/b0/e1/405232_bUuUk.jpg",
-          "common": "https://lain.bgm.tv/r/400/pic/cover/l/b0/e1/405232_bUuUk.jpg"
-        },
-        "rating": {
-          "score": 4.8
-        },
-        "eps": 16,
         "air_weekday": 1,
         "source": "bilibili",
         "bgm_matched": true,
@@ -138,6 +118,26 @@
       "id": 3
     },
     "items": [
+      {
+        "id": 270242,
+        "name": "王者？别闹！",
+        "name_cn": "王者？别闹！",
+        "images": {
+          "large": "http://lain.bgm.tv/pic/cover/l/78/99/270242_hyJ8E.jpg",
+          "common": "http://lain.bgm.tv/pic/cover/c/78/99/270242_hyJ8E.jpg"
+        },
+        "rating": {
+          "score": 5.6
+        },
+        "eps": 13,
+        "air_weekday": 3,
+        "source": "bilibili",
+        "bgm_matched": true,
+        "pub_index": "第90话",
+        "pub_time": "11:00",
+        "bilibili_season_id": 26015,
+        "is_nsfw": false
+      },
       {
         "id": 562144,
         "name": "三体短篇集：平行之境",
@@ -306,6 +306,26 @@
         "is_nsfw": false
       },
       {
+        "id": 577237,
+        "name": "仙逆剧场版 弑仙之战",
+        "name_cn": "仙逆剧场版 弑仙之战",
+        "images": {
+          "large": "https://lain.bgm.tv/pic/cover/l/33/a4/577237_F15fl.jpg",
+          "common": "https://lain.bgm.tv/r/400/pic/cover/l/33/a4/577237_F15fl.jpg"
+        },
+        "rating": {
+          "score": 6
+        },
+        "eps": 1,
+        "air_weekday": 4,
+        "source": "bilibili",
+        "bgm_matched": true,
+        "pub_index": "",
+        "pub_time": "",
+        "bilibili_season_id": 0,
+        "is_nsfw": false
+      },
+      {
         "id": 659266,
         "name": "师兄啊师兄 最终季",
         "name_cn": "",
@@ -317,26 +337,6 @@
           "score": 6.8
         },
         "eps": 26,
-        "air_weekday": 4,
-        "source": "bilibili",
-        "bgm_matched": true,
-        "pub_index": "",
-        "pub_time": "",
-        "bilibili_season_id": 0,
-        "is_nsfw": false
-      },
-      {
-        "id": 449346,
-        "name": "大理寺日志 叁",
-        "name_cn": "大理寺日志 第三季",
-        "images": {
-          "large": "https://lain.bgm.tv/pic/cover/l/fc/d2/449346_0ql6W.jpg",
-          "common": "https://lain.bgm.tv/r/400/pic/cover/l/fc/d2/449346_0ql6W.jpg"
-        },
-        "rating": {
-          "score": 6.1
-        },
-        "eps": 16,
         "air_weekday": 4,
         "source": "bilibili",
         "bgm_matched": true,
@@ -521,7 +521,7 @@
           "common": "http://lain.bgm.tv/pic/cover/c/15/95/516076_X181q.jpg"
         },
         "rating": {
-          "score": 6.7
+          "score": 6.8
         },
         "eps": 30,
         "air_weekday": 5,
@@ -644,26 +644,6 @@
           "score": 6.3
         },
         "eps": 16,
-        "air_weekday": 5,
-        "source": "bilibili",
-        "bgm_matched": true,
-        "pub_index": "",
-        "pub_time": "",
-        "bilibili_season_id": 0,
-        "is_nsfw": false
-      },
-      {
-        "id": 456303,
-        "name": "开拍啦！怪兽大电影",
-        "name_cn": "开拍啦！怪兽大电影",
-        "images": {
-          "large": "https://lain.bgm.tv/pic/cover/l/36/ae/456303_fV9xR.jpg",
-          "common": "https://lain.bgm.tv/r/400/pic/cover/l/36/ae/456303_fV9xR.jpg"
-        },
-        "rating": {
-          "score": 6
-        },
-        "eps": 12,
         "air_weekday": 5,
         "source": "bilibili",
         "bgm_matched": true,
@@ -1061,27 +1041,7 @@
           "common": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx200228-r8Bm5BulKKOS.jpg"
         },
         "rating": {
-          "score": 7.1
-        },
-        "eps": 0,
-        "air_weekday": 5,
-        "source": "anilist",
-        "bgm_matched": false,
-        "pub_index": "",
-        "pub_time": "",
-        "bilibili_season_id": 0,
-        "is_nsfw": true
-      },
-      {
-        "id": 10191452,
-        "name": "淫モラル・ゲームマスター THE ANIMATION",
-        "name_cn": "淫モラル・ゲームマスター THE ANIMATION",
-        "images": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191452-5303uC2Sntze.png",
-          "common": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx191452-5303uC2Sntze.png"
-        },
-        "rating": {
-          "score": 6.3
+          "score": 7.0
         },
         "eps": 0,
         "air_weekday": 5,
@@ -1102,6 +1062,26 @@
         },
         "rating": {
           "score": 6.6
+        },
+        "eps": 0,
+        "air_weekday": 5,
+        "source": "anilist",
+        "bgm_matched": false,
+        "pub_index": "",
+        "pub_time": "",
+        "bilibili_season_id": 0,
+        "is_nsfw": true
+      },
+      {
+        "id": 10191452,
+        "name": "淫モラル・ゲームマスター THE ANIMATION",
+        "name_cn": "淫モラル・ゲームマスター THE ANIMATION",
+        "images": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191452-5303uC2Sntze.png",
+          "common": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx191452-5303uC2Sntze.png"
+        },
+        "rating": {
+          "score": 6.3
         },
         "eps": 0,
         "air_weekday": 5,
@@ -1573,15 +1553,15 @@
         "is_nsfw": true
       },
       {
-        "id": 10178557,
-        "name": "祓魔○女シャルロット",
-        "name_cn": "祓魔○女シャルロット",
+        "id": 10192452,
+        "name": "好色の忠義くノ一ぼたん",
+        "name_cn": "好色の忠義くノ一ぼたん",
         "images": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx178557-yjrjuYOOCCbs.png",
-          "common": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx178557-yjrjuYOOCCbs.png"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx192452-sPIuxMLvBMNT.png",
+          "common": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx192452-sPIuxMLvBMNT.png"
         },
         "rating": {
-          "score": 5.4
+          "score": 5.8
         },
         "eps": 0,
         "air_weekday": 5,
@@ -1593,15 +1573,15 @@
         "is_nsfw": true
       },
       {
-        "id": 10192452,
-        "name": "好色の忠義くノ一ぼたん",
-        "name_cn": "好色の忠義くノ一ぼたん",
+        "id": 10178557,
+        "name": "祓魔○女シャルロット",
+        "name_cn": "祓魔○女シャルロット",
         "images": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx192452-sPIuxMLvBMNT.png",
-          "common": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx192452-sPIuxMLvBMNT.png"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx178557-yjrjuYOOCCbs.png",
+          "common": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx178557-yjrjuYOOCCbs.png"
         },
         "rating": {
-          "score": 5.8
+          "score": 5.4
         },
         "eps": 0,
         "air_weekday": 5,
@@ -1801,7 +1781,7 @@
           "common": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx209982-4qVPmKV8LmXS.png"
         },
         "rating": {
-          "score": 5.6
+          "score": 5.7
         },
         "eps": 0,
         "air_weekday": 5,
@@ -2093,15 +2073,15 @@
         "is_nsfw": true
       },
       {
-        "id": 10199164,
-        "name": "聖宝晶華セイントライムVN ～VeasTubeエロエロ配信Edition♪～",
-        "name_cn": "聖宝晶華セイントライムVN ～VeasTubeエロエロ配信Edition♪～",
+        "id": 10216926,
+        "name": "お隣の贄",
+        "name_cn": "お隣の贄",
         "images": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199164-kQ2sVvNXU392.jpg",
-          "common": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx199164-kQ2sVvNXU392.jpg"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216926-FDFaH12RueCw.png",
+          "common": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx216926-FDFaH12RueCw.png"
         },
         "rating": {
-          "score": 5.2
+          "score": 6.0
         },
         "eps": 0,
         "air_weekday": 5,
@@ -2113,15 +2093,15 @@
         "is_nsfw": true
       },
       {
-        "id": 10216926,
-        "name": "お隣の贄",
-        "name_cn": "お隣の贄",
+        "id": 10199164,
+        "name": "聖宝晶華セイントライムVN ～VeasTubeエロエロ配信Edition♪～",
+        "name_cn": "聖宝晶華セイントライムVN ～VeasTubeエロエロ配信Edition♪～",
         "images": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216926-FDFaH12RueCw.png",
-          "common": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx216926-FDFaH12RueCw.png"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx199164-kQ2sVvNXU392.jpg",
+          "common": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx199164-kQ2sVvNXU392.jpg"
         },
         "rating": {
-          "score": 6.0
+          "score": 5.2
         },
         "eps": 0,
         "air_weekday": 5,
@@ -2400,6 +2380,26 @@
         "is_nsfw": false
       },
       {
+        "id": 577190,
+        "name": "遮天剧场版 背棺战王腾",
+        "name_cn": "遮天剧场版 背棺战王腾",
+        "images": {
+          "large": "https://lain.bgm.tv/pic/cover/l/75/3c/577190_sSD00.jpg",
+          "common": "https://lain.bgm.tv/r/400/pic/cover/l/75/3c/577190_sSD00.jpg"
+        },
+        "rating": {
+          "score": 6.4
+        },
+        "eps": 1,
+        "air_weekday": 6,
+        "source": "bilibili",
+        "bgm_matched": true,
+        "pub_index": "",
+        "pub_time": "",
+        "bilibili_season_id": 0,
+        "is_nsfw": false
+      },
+      {
         "id": 507820,
         "name": "大王饶命 第三季",
         "name_cn": "大王饶命 第三季",
@@ -2428,29 +2428,9 @@
           "common": "https://lain.bgm.tv/r/400/pic/cover/l/28/7b/507527_8m2wC.jpg"
         },
         "rating": {
-          "score": 6.6
+          "score": 6.7
         },
         "eps": 18,
-        "air_weekday": 6,
-        "source": "bilibili",
-        "bgm_matched": true,
-        "pub_index": "",
-        "pub_time": "",
-        "bilibili_season_id": 0,
-        "is_nsfw": false
-      },
-      {
-        "id": 577190,
-        "name": "遮天剧场版 背棺战王腾",
-        "name_cn": "遮天剧场版 背棺战王腾",
-        "images": {
-          "large": "https://lain.bgm.tv/pic/cover/l/75/3c/577190_sSD00.jpg",
-          "common": "https://lain.bgm.tv/r/400/pic/cover/l/75/3c/577190_sSD00.jpg"
-        },
-        "rating": {
-          "score": 6.4
-        },
-        "eps": 1,
         "air_weekday": 6,
         "source": "bilibili",
         "bgm_matched": true,
