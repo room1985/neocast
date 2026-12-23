@@ -147,7 +147,7 @@
           "common": "http://lain.bgm.tv/pic/cover/c/0e/a1/562144_c2537.jpg"
         },
         "rating": {
-          "score": 0
+          "score": 8
         },
         "eps": 6,
         "air_weekday": 3,
@@ -247,7 +247,7 @@
           "common": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx202895-sAj8ZJSRQ2SR.png"
         },
         "rating": {
-          "score": 6.1
+          "score": 6.2
         },
         "eps": 0,
         "air_weekday": 3,
@@ -274,7 +274,7 @@
           "common": "http://lain.bgm.tv/pic/cover/c/a5/4a/461585_C8yxC.jpg"
         },
         "rating": {
-          "score": 5.7
+          "score": 5.9
         },
         "eps": 26,
         "air_weekday": 4,
@@ -366,26 +366,6 @@
         "is_nsfw": false
       },
       {
-        "id": 449346,
-        "name": "大理寺日志 叁",
-        "name_cn": "大理寺日志 第三季",
-        "images": {
-          "large": "https://lain.bgm.tv/pic/cover/l/fc/d2/449346_0ql6W.jpg",
-          "common": "https://lain.bgm.tv/r/400/pic/cover/l/fc/d2/449346_0ql6W.jpg"
-        },
-        "rating": {
-          "score": 6.1
-        },
-        "eps": 16,
-        "air_weekday": 4,
-        "source": "bilibili",
-        "bgm_matched": true,
-        "pub_index": "",
-        "pub_time": "",
-        "bilibili_season_id": 0,
-        "is_nsfw": false
-      },
-      {
         "id": 520299,
         "name": "斩神之凡尘神域 第2季",
         "name_cn": "",
@@ -441,6 +421,46 @@
         "source": "anilist",
         "bgm_matched": false,
         "pub_index": "第9話",
+        "pub_time": "",
+        "bilibili_season_id": 0,
+        "is_nsfw": true
+      },
+      {
+        "id": 10209982,
+        "name": "パイハメ家族",
+        "name_cn": "パイハメ家族",
+        "images": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209982-4qVPmKV8LmXS.png",
+          "common": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx209982-4qVPmKV8LmXS.png"
+        },
+        "rating": {
+          "score": 5.7
+        },
+        "eps": 0,
+        "air_weekday": 4,
+        "source": "anilist",
+        "bgm_matched": false,
+        "pub_index": "第3話",
+        "pub_time": "",
+        "bilibili_season_id": 0,
+        "is_nsfw": true
+      },
+      {
+        "id": 10187304,
+        "name": "淫触王デマール",
+        "name_cn": "淫触王デマール",
+        "images": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx187304-CwTKRUiG6kRd.png",
+          "common": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx187304-CwTKRUiG6kRd.png"
+        },
+        "rating": {
+          "score": 5.7
+        },
+        "eps": 0,
+        "air_weekday": 4,
+        "source": "anilist",
+        "bgm_matched": false,
+        "pub_index": "第2話",
         "pub_time": "",
         "bilibili_season_id": 0,
         "is_nsfw": true
@@ -1573,26 +1593,6 @@
         "is_nsfw": true
       },
       {
-        "id": 10211557,
-        "name": "フラチ",
-        "name_cn": "フラチ",
-        "images": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx211557-PN1R4dpTOekY.png",
-          "common": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx211557-PN1R4dpTOekY.png"
-        },
-        "rating": {
-          "score": 6.7
-        },
-        "eps": 2,
-        "air_weekday": 5,
-        "source": "anilist",
-        "bgm_matched": false,
-        "pub_index": "",
-        "pub_time": "",
-        "bilibili_season_id": 0,
-        "is_nsfw": true
-      },
-      {
         "id": 10213733,
         "name": "彼女催眠",
         "name_cn": "彼女催眠",
@@ -1604,6 +1604,26 @@
           "score": 6.4
         },
         "eps": 0,
+        "air_weekday": 5,
+        "source": "anilist",
+        "bgm_matched": false,
+        "pub_index": "",
+        "pub_time": "",
+        "bilibili_season_id": 0,
+        "is_nsfw": true
+      },
+      {
+        "id": 10211557,
+        "name": "フラチ",
+        "name_cn": "フラチ",
+        "images": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx211557-PN1R4dpTOekY.png",
+          "common": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx211557-PN1R4dpTOekY.png"
+        },
+        "rating": {
+          "score": 6.7
+        },
+        "eps": 2,
         "air_weekday": 5,
         "source": "anilist",
         "bgm_matched": false,
@@ -1753,15 +1773,15 @@
         "is_nsfw": true
       },
       {
-        "id": 10186308,
-        "name": "甘いイジワル",
-        "name_cn": "甘いイジワル",
+        "id": 10211338,
+        "name": "ハーレム島へようこそ！",
+        "name_cn": "ハーレム島へようこそ！",
         "images": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186308-REUfR4DxBB18.png",
-          "common": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx186308-REUfR4DxBB18.png"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx211338-If49uIjNKPgt.png",
+          "common": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx211338-If49uIjNKPgt.png"
         },
         "rating": {
-          "score": 5.9
+          "score": 5.6
         },
         "eps": 0,
         "air_weekday": 5,
@@ -1773,15 +1793,15 @@
         "is_nsfw": true
       },
       {
-        "id": 10211338,
-        "name": "ハーレム島へようこそ！",
-        "name_cn": "ハーレム島へようこそ！",
+        "id": 10186308,
+        "name": "甘いイジワル",
+        "name_cn": "甘いイジワル",
         "images": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx211338-If49uIjNKPgt.png",
-          "common": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx211338-If49uIjNKPgt.png"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx186308-REUfR4DxBB18.png",
+          "common": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx186308-REUfR4DxBB18.png"
         },
         "rating": {
-          "score": 5.6
+          "score": 5.9
         },
         "eps": 0,
         "air_weekday": 5,
@@ -1822,26 +1842,6 @@
         },
         "rating": {
           "score": 6.0
-        },
-        "eps": 0,
-        "air_weekday": 5,
-        "source": "anilist",
-        "bgm_matched": false,
-        "pub_index": "",
-        "pub_time": "",
-        "bilibili_season_id": 0,
-        "is_nsfw": true
-      },
-      {
-        "id": 10209982,
-        "name": "パイハメ家族",
-        "name_cn": "パイハメ家族",
-        "images": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx209982-4qVPmKV8LmXS.png",
-          "common": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx209982-4qVPmKV8LmXS.png"
-        },
-        "rating": {
-          "score": 5.7
         },
         "eps": 0,
         "air_weekday": 5,
@@ -1961,7 +1961,7 @@
           "common": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx208361-4uMcLF44TJmM.png"
         },
         "rating": {
-          "score": 5.7
+          "score": 5.8
         },
         "eps": 0,
         "air_weekday": 5,
@@ -2053,6 +2053,26 @@
         "is_nsfw": true
       },
       {
+        "id": 10216171,
+        "name": "真面目なキミにハマるカラダ THE ANIMATION",
+        "name_cn": "真面目なキミにハマるカラダ THE ANIMATION",
+        "images": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216171-IhhbG5GAio2C.png",
+          "common": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx216171-IhhbG5GAio2C.png"
+        },
+        "rating": {
+          "score": 6.5
+        },
+        "eps": 0,
+        "air_weekday": 5,
+        "source": "anilist",
+        "bgm_matched": false,
+        "pub_index": "",
+        "pub_time": "",
+        "bilibili_season_id": 0,
+        "is_nsfw": true
+      },
+      {
         "id": 10195033,
         "name": "危険な森 おにごっこ",
         "name_cn": "危険な森 おにごっこ",
@@ -2082,26 +2102,6 @@
         },
         "rating": {
           "score": 6.0
-        },
-        "eps": 0,
-        "air_weekday": 5,
-        "source": "anilist",
-        "bgm_matched": false,
-        "pub_index": "",
-        "pub_time": "",
-        "bilibili_season_id": 0,
-        "is_nsfw": true
-      },
-      {
-        "id": 10216171,
-        "name": "真面目なキミにハマるカラダ THE ANIMATION",
-        "name_cn": "真面目なキミにハマるカラダ THE ANIMATION",
-        "images": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216171-IhhbG5GAio2C.png",
-          "common": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx216171-IhhbG5GAio2C.png"
-        },
-        "rating": {
-          "score": 6.5
         },
         "eps": 0,
         "air_weekday": 5,
@@ -2193,26 +2193,6 @@
         "is_nsfw": true
       },
       {
-        "id": 10201153,
-        "name": "聖光閃姫ポニーセレス",
-        "name_cn": "聖光閃姫ポニーセレス",
-        "images": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx201153-9xwz47bJi3wp.png",
-          "common": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx201153-9xwz47bJi3wp.png"
-        },
-        "rating": {
-          "score": 5.1
-        },
-        "eps": 0,
-        "air_weekday": 5,
-        "source": "anilist",
-        "bgm_matched": false,
-        "pub_index": "",
-        "pub_time": "",
-        "bilibili_season_id": 0,
-        "is_nsfw": true
-      },
-      {
         "id": 10214551,
         "name": "桜春女学院の男優",
         "name_cn": "桜春女学院の男優",
@@ -2233,15 +2213,15 @@
         "is_nsfw": true
       },
       {
-        "id": 10187304,
-        "name": "淫触王デマール",
-        "name_cn": "淫触王デマール",
+        "id": 10201153,
+        "name": "聖光閃姫ポニーセレス",
+        "name_cn": "聖光閃姫ポニーセレス",
         "images": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx187304-CwTKRUiG6kRd.png",
-          "common": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx187304-CwTKRUiG6kRd.png"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx201153-9xwz47bJi3wp.png",
+          "common": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx201153-9xwz47bJi3wp.png"
         },
         "rating": {
-          "score": 5.7
+          "score": 5.1
         },
         "eps": 0,
         "air_weekday": 5,
@@ -2380,26 +2360,6 @@
         "is_nsfw": false
       },
       {
-        "id": 627556,
-        "name": "呼唤少女特别篇 想做的事到底是什么",
-        "name_cn": "",
-        "images": {
-          "large": "https://lain.bgm.tv/pic/cover/l/20/3f/627556_tk605.jpg",
-          "common": "https://lain.bgm.tv/r/400/pic/cover/l/20/3f/627556_tk605.jpg"
-        },
-        "rating": {
-          "score": 6.7
-        },
-        "eps": 1,
-        "air_weekday": 6,
-        "source": "bilibili",
-        "bgm_matched": true,
-        "pub_index": "",
-        "pub_time": "",
-        "bilibili_season_id": 0,
-        "is_nsfw": false
-      },
-      {
         "id": 492481,
         "name": "八仙！",
         "name_cn": "八仙！",
@@ -2451,6 +2411,26 @@
           "score": 6.6
         },
         "eps": 18,
+        "air_weekday": 6,
+        "source": "bilibili",
+        "bgm_matched": true,
+        "pub_index": "",
+        "pub_time": "",
+        "bilibili_season_id": 0,
+        "is_nsfw": false
+      },
+      {
+        "id": 627556,
+        "name": "呼唤少女特别篇 想做的事到底是什么",
+        "name_cn": "",
+        "images": {
+          "large": "https://lain.bgm.tv/pic/cover/l/20/3f/627556_tk605.jpg",
+          "common": "https://lain.bgm.tv/r/400/pic/cover/l/20/3f/627556_tk605.jpg"
+        },
+        "rating": {
+          "score": 6.7
+        },
+        "eps": 1,
         "air_weekday": 6,
         "source": "bilibili",
         "bgm_matched": true,
@@ -2618,26 +2598,6 @@
           "score": 7.3
         },
         "eps": 52,
-        "air_weekday": 7,
-        "source": "bilibili",
-        "bgm_matched": true,
-        "pub_index": "",
-        "pub_time": "",
-        "bilibili_season_id": 0,
-        "is_nsfw": false
-      },
-      {
-        "id": 712000,
-        "name": "牧神记 伍",
-        "name_cn": "牧神记5",
-        "images": {
-          "large": "https://lain.bgm.tv/pic/cover/l/da/c8/712000_U6uYG.jpg",
-          "common": "https://lain.bgm.tv/r/400/pic/cover/l/da/c8/712000_U6uYG.jpg"
-        },
-        "rating": {
-          "score": 6.4
-        },
-        "eps": 26,
         "air_weekday": 7,
         "source": "bilibili",
         "bgm_matched": true,
