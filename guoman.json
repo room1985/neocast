@@ -147,7 +147,7 @@
           "common": "http://lain.bgm.tv/pic/cover/c/0e/a1/562144_c2537.jpg"
         },
         "rating": {
-          "score": 8
+          "score": 7
         },
         "eps": 6,
         "air_weekday": 3,
@@ -357,6 +357,26 @@
           "score": 6.8
         },
         "eps": 26,
+        "air_weekday": 4,
+        "source": "bilibili",
+        "bgm_matched": true,
+        "pub_index": "",
+        "pub_time": "",
+        "bilibili_season_id": 0,
+        "is_nsfw": false
+      },
+      {
+        "id": 449346,
+        "name": "大理寺日志 叁",
+        "name_cn": "大理寺日志 第三季",
+        "images": {
+          "large": "https://lain.bgm.tv/pic/cover/l/fc/d2/449346_0ql6W.jpg",
+          "common": "https://lain.bgm.tv/r/400/pic/cover/l/fc/d2/449346_0ql6W.jpg"
+        },
+        "rating": {
+          "score": 6.1
+        },
+        "eps": 16,
         "air_weekday": 4,
         "source": "bilibili",
         "bgm_matched": true,
@@ -2360,6 +2380,26 @@
         "is_nsfw": false
       },
       {
+        "id": 627556,
+        "name": "呼唤少女特别篇 想做的事到底是什么",
+        "name_cn": "",
+        "images": {
+          "large": "https://lain.bgm.tv/pic/cover/l/20/3f/627556_tk605.jpg",
+          "common": "https://lain.bgm.tv/r/400/pic/cover/l/20/3f/627556_tk605.jpg"
+        },
+        "rating": {
+          "score": 6.7
+        },
+        "eps": 1,
+        "air_weekday": 6,
+        "source": "bilibili",
+        "bgm_matched": true,
+        "pub_index": "",
+        "pub_time": "",
+        "bilibili_season_id": 0,
+        "is_nsfw": false
+      },
+      {
         "id": 492481,
         "name": "八仙！",
         "name_cn": "八仙！",
@@ -2411,26 +2451,6 @@
           "score": 6.6
         },
         "eps": 18,
-        "air_weekday": 6,
-        "source": "bilibili",
-        "bgm_matched": true,
-        "pub_index": "",
-        "pub_time": "",
-        "bilibili_season_id": 0,
-        "is_nsfw": false
-      },
-      {
-        "id": 627556,
-        "name": "呼唤少女特别篇 想做的事到底是什么",
-        "name_cn": "",
-        "images": {
-          "large": "https://lain.bgm.tv/pic/cover/l/20/3f/627556_tk605.jpg",
-          "common": "https://lain.bgm.tv/r/400/pic/cover/l/20/3f/627556_tk605.jpg"
-        },
-        "rating": {
-          "score": 6.7
-        },
-        "eps": 1,
         "air_weekday": 6,
         "source": "bilibili",
         "bgm_matched": true,
@@ -2501,7 +2521,7 @@
         "air_weekday": 7,
         "source": "bilibili",
         "bgm_matched": true,
-        "pub_index": "第114话",
+        "pub_index": "第115话",
         "pub_time": "11:00",
         "bilibili_season_id": 45969,
         "is_nsfw": false
@@ -2598,6 +2618,26 @@
           "score": 7.3
         },
         "eps": 52,
+        "air_weekday": 7,
+        "source": "bilibili",
+        "bgm_matched": true,
+        "pub_index": "",
+        "pub_time": "",
+        "bilibili_season_id": 0,
+        "is_nsfw": false
+      },
+      {
+        "id": 712000,
+        "name": "牧神记 伍",
+        "name_cn": "牧神记5",
+        "images": {
+          "large": "https://lain.bgm.tv/pic/cover/l/da/c8/712000_U6uYG.jpg",
+          "common": "https://lain.bgm.tv/r/400/pic/cover/l/da/c8/712000_U6uYG.jpg"
+        },
+        "rating": {
+          "score": 6.4
+        },
+        "eps": 26,
         "air_weekday": 7,
         "source": "bilibili",
         "bgm_matched": true,
