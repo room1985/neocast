@@ -2625,26 +2625,6 @@
         "pub_time": "",
         "bilibili_season_id": 0,
         "is_nsfw": false
-      },
-      {
-        "id": 712000,
-        "name": "牧神记 伍",
-        "name_cn": "牧神记5",
-        "images": {
-          "large": "https://lain.bgm.tv/pic/cover/l/da/c8/712000_U6uYG.jpg",
-          "common": "https://lain.bgm.tv/r/400/pic/cover/l/da/c8/712000_U6uYG.jpg"
-        },
-        "rating": {
-          "score": 6.4
-        },
-        "eps": 26,
-        "air_weekday": 7,
-        "source": "bilibili",
-        "bgm_matched": true,
-        "pub_index": "",
-        "pub_time": "",
-        "bilibili_season_id": 0,
-        "is_nsfw": false
       }
     ]
   }
