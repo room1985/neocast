@@ -119,23 +119,23 @@
     },
     "items": [
       {
-        "id": 270242,
-        "name": "王者？别闹！",
-        "name_cn": "王者？别闹！",
+        "id": 564202,
+        "name": "闽都侠仙传之靖姑",
+        "name_cn": "闽都侠仙传之靖姑",
         "images": {
-          "large": "http://lain.bgm.tv/pic/cover/l/78/99/270242_hyJ8E.jpg",
-          "common": "http://lain.bgm.tv/pic/cover/c/78/99/270242_hyJ8E.jpg"
+          "large": "http://lain.bgm.tv/pic/cover/l/e3/60/564202_X8Xrq.jpg",
+          "common": "http://lain.bgm.tv/pic/cover/c/e3/60/564202_X8Xrq.jpg"
         },
         "rating": {
-          "score": 5.6
+          "score": 0
         },
-        "eps": 13,
+        "eps": 15,
         "air_weekday": 3,
         "source": "bilibili",
         "bgm_matched": true,
-        "pub_index": "第90话",
+        "pub_index": "第1话~第2话",
         "pub_time": "11:00",
-        "bilibili_season_id": 26015,
+        "bilibili_season_id": 306531,
         "is_nsfw": false
       },
       {
@@ -153,29 +153,9 @@
         "air_weekday": 3,
         "source": "bilibili",
         "bgm_matched": true,
-        "pub_index": "第1话~第2话",
+        "pub_index": "第3话",
         "pub_time": "11:00",
         "bilibili_season_id": 358613,
-        "is_nsfw": false
-      },
-      {
-        "id": 565411,
-        "name": "我是不白吃",
-        "name_cn": "我是不白吃",
-        "images": {
-          "large": "http://lain.bgm.tv/pic/cover/l/3d/fe/565411_sch55.jpg",
-          "common": "http://lain.bgm.tv/pic/cover/c/3d/fe/565411_sch55.jpg"
-        },
-        "rating": {
-          "score": 0
-        },
-        "eps": 0,
-        "air_weekday": 3,
-        "source": "bilibili",
-        "bgm_matched": true,
-        "pub_index": "第1117话",
-        "pub_time": "19:00",
-        "bilibili_season_id": 34149,
         "is_nsfw": false
       },
       {
@@ -187,7 +167,7 @@
           "common": "https://lain.bgm.tv/r/400/pic/cover/l/17/9e/695405_j9Ucs.jpg"
         },
         "rating": {
-          "score": 3.3
+          "score": 3.2
         },
         "eps": 1,
         "air_weekday": 3,
@@ -394,7 +374,7 @@
           "common": "https://lain.bgm.tv/r/400/pic/cover/l/06/9c/520299_IS833.jpg"
         },
         "rating": {
-          "score": 6
+          "score": 6.1
         },
         "eps": 15,
         "air_weekday": 4,
@@ -2440,6 +2420,26 @@
         "is_nsfw": false
       },
       {
+        "id": 565411,
+        "name": "我是不白吃",
+        "name_cn": "我是不白吃",
+        "images": {
+          "large": "http://lain.bgm.tv/pic/cover/l/3d/fe/565411_sch55.jpg",
+          "common": "http://lain.bgm.tv/pic/cover/c/3d/fe/565411_sch55.jpg"
+        },
+        "rating": {
+          "score": 0
+        },
+        "eps": 0,
+        "air_weekday": 6,
+        "source": "bilibili",
+        "bgm_matched": true,
+        "pub_index": "第1118话",
+        "pub_time": "19:00",
+        "bilibili_season_id": 34149,
+        "is_nsfw": false
+      },
+      {
         "id": 627556,
         "name": "呼唤少女特别篇 想做的事到底是什么",
         "name_cn": "",
@@ -2548,7 +2548,7 @@
           "common": "https://lain.bgm.tv/r/400/pic/cover/l/b9/99/577226_CLc9Z.jpg"
         },
         "rating": {
-          "score": 6.9
+          "score": 6.8
         },
         "eps": 3,
         "air_weekday": 6,
