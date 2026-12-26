@@ -793,26 +793,6 @@
         "is_nsfw": false
       },
       {
-        "id": 575244,
-        "name": "沧元图3",
-        "name_cn": "沧元图 第三季",
-        "images": {
-          "large": "https://lain.bgm.tv/pic/cover/l/a2/4a/575244_8OmeD.jpg",
-          "common": "https://lain.bgm.tv/r/400/pic/cover/l/a2/4a/575244_8OmeD.jpg"
-        },
-        "rating": {
-          "score": 5.8
-        },
-        "eps": 0,
-        "air_weekday": 5,
-        "source": "bilibili",
-        "bgm_matched": true,
-        "pub_index": "",
-        "pub_time": "",
-        "bilibili_season_id": 0,
-        "is_nsfw": false
-      },
-      {
         "id": 607929,
         "name": "百日成王",
         "name_cn": "百日成王",
@@ -824,6 +804,26 @@
           "score": 5.5
         },
         "eps": 25,
+        "air_weekday": 5,
+        "source": "bilibili",
+        "bgm_matched": true,
+        "pub_index": "",
+        "pub_time": "",
+        "bilibili_season_id": 0,
+        "is_nsfw": false
+      },
+      {
+        "id": 575244,
+        "name": "沧元图3",
+        "name_cn": "沧元图 第三季",
+        "images": {
+          "large": "https://lain.bgm.tv/pic/cover/l/a2/4a/575244_8OmeD.jpg",
+          "common": "https://lain.bgm.tv/r/400/pic/cover/l/a2/4a/575244_8OmeD.jpg"
+        },
+        "rating": {
+          "score": 5.8
+        },
+        "eps": 0,
         "air_weekday": 5,
         "source": "bilibili",
         "bgm_matched": true,
@@ -1121,7 +1121,7 @@
           "common": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx172218-r6MOczPWLoif.png"
         },
         "rating": {
-          "score": 6.5
+          "score": 6.4
         },
         "eps": 0,
         "air_weekday": 5,
@@ -1193,15 +1193,15 @@
         "is_nsfw": true
       },
       {
-        "id": 10191452,
-        "name": "淫モラル・ゲームマスター THE ANIMATION",
-        "name_cn": "淫モラル・ゲームマスター THE ANIMATION",
+        "id": 10185001,
+        "name": "知らないこと知りたいの？ The Animation",
+        "name_cn": "知らないこと知りたいの？ The Animation",
         "images": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191452-5303uC2Sntze.png",
-          "common": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx191452-5303uC2Sntze.png"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185001-ueqGXlmN8iVe.png",
+          "common": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx185001-ueqGXlmN8iVe.png"
         },
         "rating": {
-          "score": 6.3
+          "score": 6.6
         },
         "eps": 0,
         "air_weekday": 5,
@@ -1213,15 +1213,15 @@
         "is_nsfw": true
       },
       {
-        "id": 10185001,
-        "name": "知らないこと知りたいの？ The Animation",
-        "name_cn": "知らないこと知りたいの？ The Animation",
+        "id": 10191452,
+        "name": "淫モラル・ゲームマスター THE ANIMATION",
+        "name_cn": "淫モラル・ゲームマスター THE ANIMATION",
         "images": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185001-ueqGXlmN8iVe.png",
-          "common": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx185001-ueqGXlmN8iVe.png"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191452-5303uC2Sntze.png",
+          "common": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx191452-5303uC2Sntze.png"
         },
         "rating": {
-          "score": 6.6
+          "score": 6.3
         },
         "eps": 0,
         "air_weekday": 5,
@@ -1653,26 +1653,6 @@
         "is_nsfw": true
       },
       {
-        "id": 10213733,
-        "name": "彼女催眠",
-        "name_cn": "彼女催眠",
-        "images": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213733-cZ0bFNkypDtV.png",
-          "common": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx213733-cZ0bFNkypDtV.png"
-        },
-        "rating": {
-          "score": 6.5
-        },
-        "eps": 0,
-        "air_weekday": 5,
-        "source": "anilist",
-        "bgm_matched": false,
-        "pub_index": "",
-        "pub_time": "",
-        "bilibili_season_id": 0,
-        "is_nsfw": true
-      },
-      {
         "id": 10211557,
         "name": "フラチ",
         "name_cn": "フラチ",
@@ -1684,6 +1664,26 @@
           "score": 6.7
         },
         "eps": 2,
+        "air_weekday": 5,
+        "source": "anilist",
+        "bgm_matched": false,
+        "pub_index": "",
+        "pub_time": "",
+        "bilibili_season_id": 0,
+        "is_nsfw": true
+      },
+      {
+        "id": 10213733,
+        "name": "彼女催眠",
+        "name_cn": "彼女催眠",
+        "images": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213733-cZ0bFNkypDtV.png",
+          "common": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx213733-cZ0bFNkypDtV.png"
+        },
+        "rating": {
+          "score": 6.5
+        },
+        "eps": 0,
         "air_weekday": 5,
         "source": "anilist",
         "bgm_matched": false,
@@ -2273,15 +2273,15 @@
         "is_nsfw": true
       },
       {
-        "id": 10201153,
-        "name": "聖光閃姫ポニーセレス",
-        "name_cn": "聖光閃姫ポニーセレス",
+        "id": 10212575,
+        "name": "サレ妻は奪われたい",
+        "name_cn": "サレ妻は奪われたい",
         "images": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx201153-9xwz47bJi3wp.png",
-          "common": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx201153-9xwz47bJi3wp.png"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212575-92x6aBTN9JCL.png",
+          "common": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx212575-92x6aBTN9JCL.png"
         },
         "rating": {
-          "score": 5.1
+          "score": 6.0
         },
         "eps": 0,
         "air_weekday": 5,
@@ -2293,15 +2293,15 @@
         "is_nsfw": true
       },
       {
-        "id": 10212575,
-        "name": "サレ妻は奪われたい",
-        "name_cn": "サレ妻は奪われたい",
+        "id": 10201153,
+        "name": "聖光閃姫ポニーセレス",
+        "name_cn": "聖光閃姫ポニーセレス",
         "images": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx212575-92x6aBTN9JCL.png",
-          "common": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx212575-92x6aBTN9JCL.png"
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx201153-9xwz47bJi3wp.png",
+          "common": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx201153-9xwz47bJi3wp.png"
         },
         "rating": {
-          "score": 5.9
+          "score": 5.1
         },
         "eps": 0,
         "air_weekday": 5,
@@ -2678,6 +2678,26 @@
           "score": 7.3
         },
         "eps": 52,
+        "air_weekday": 7,
+        "source": "bilibili",
+        "bgm_matched": true,
+        "pub_index": "",
+        "pub_time": "",
+        "bilibili_season_id": 0,
+        "is_nsfw": false
+      },
+      {
+        "id": 712000,
+        "name": "牧神记 伍",
+        "name_cn": "牧神记5",
+        "images": {
+          "large": "https://lain.bgm.tv/pic/cover/l/da/c8/712000_U6uYG.jpg",
+          "common": "https://lain.bgm.tv/r/400/pic/cover/l/da/c8/712000_U6uYG.jpg"
+        },
+        "rating": {
+          "score": 6.4
+        },
+        "eps": 26,
         "air_weekday": 7,
         "source": "bilibili",
         "bgm_matched": true,
