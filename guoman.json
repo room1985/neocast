@@ -237,6 +237,26 @@
         "pub_time": "",
         "bilibili_season_id": 0,
         "is_nsfw": true
+      },
+      {
+        "id": 10221686,
+        "name": "迷情 第三話",
+        "name_cn": "迷情 第三話",
+        "images": {
+          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b221686-uKQsCmPnLno3.jpg",
+          "common": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b221686-uKQsCmPnLno3.jpg"
+        },
+        "rating": {
+          "score": 0
+        },
+        "eps": 0,
+        "air_weekday": 3,
+        "source": "anilist",
+        "bgm_matched": false,
+        "pub_index": "",
+        "pub_time": "",
+        "bilibili_season_id": 0,
+        "is_nsfw": true
       }
     ]
   },
@@ -260,7 +280,7 @@
         "air_weekday": 4,
         "source": "bilibili",
         "bgm_matched": true,
-        "pub_index": "第3话",
+        "pub_index": "第4话",
         "pub_time": "11:00",
         "bilibili_season_id": 118958,
         "is_nsfw": false
