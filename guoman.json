@@ -133,7 +133,7 @@
         "air_weekday": 3,
         "source": "bilibili",
         "bgm_matched": true,
-        "pub_index": "第1话~第2话",
+        "pub_index": "即将更新 第1话~第2话",
         "pub_time": "11:00",
         "bilibili_season_id": 306531,
         "is_nsfw": false
@@ -153,7 +153,7 @@
         "air_weekday": 3,
         "source": "bilibili",
         "bgm_matched": true,
-        "pub_index": "第3话",
+        "pub_index": "即将更新 第3话",
         "pub_time": "11:00",
         "bilibili_season_id": 358613,
         "is_nsfw": false
@@ -357,6 +357,26 @@
           "score": 6.8
         },
         "eps": 26,
+        "air_weekday": 4,
+        "source": "bilibili",
+        "bgm_matched": true,
+        "pub_index": "",
+        "pub_time": "",
+        "bilibili_season_id": 0,
+        "is_nsfw": false
+      },
+      {
+        "id": 449346,
+        "name": "大理寺日志 叁",
+        "name_cn": "大理寺日志 第三季",
+        "images": {
+          "large": "https://lain.bgm.tv/pic/cover/l/fc/d2/449346_0ql6W.jpg",
+          "common": "https://lain.bgm.tv/r/400/pic/cover/l/fc/d2/449346_0ql6W.jpg"
+        },
+        "rating": {
+          "score": 6.2
+        },
+        "eps": 16,
         "air_weekday": 4,
         "source": "bilibili",
         "bgm_matched": true,
@@ -2434,29 +2454,9 @@
         "air_weekday": 6,
         "source": "bilibili",
         "bgm_matched": true,
-        "pub_index": "第206话",
+        "pub_index": "第207话",
         "pub_time": "11:00",
         "bilibili_season_id": 28747,
-        "is_nsfw": false
-      },
-      {
-        "id": 565411,
-        "name": "我是不白吃",
-        "name_cn": "我是不白吃",
-        "images": {
-          "large": "http://lain.bgm.tv/pic/cover/l/3d/fe/565411_sch55.jpg",
-          "common": "http://lain.bgm.tv/pic/cover/c/3d/fe/565411_sch55.jpg"
-        },
-        "rating": {
-          "score": 0
-        },
-        "eps": 0,
-        "air_weekday": 6,
-        "source": "bilibili",
-        "bgm_matched": true,
-        "pub_index": "第1118话",
-        "pub_time": "19:00",
-        "bilibili_season_id": 34149,
         "is_nsfw": false
       },
       {
