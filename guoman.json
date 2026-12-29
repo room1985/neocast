@@ -647,7 +647,7 @@
         "air_weekday": 5,
         "source": "bilibili",
         "bgm_matched": true,
-        "pub_index": "第4话",
+        "pub_index": "第5话",
         "pub_time": "11:00",
         "bilibili_season_id": 119021,
         "is_nsfw": false
@@ -667,7 +667,7 @@
         "air_weekday": 5,
         "source": "bilibili",
         "bgm_matched": true,
-        "pub_index": "第7话",
+        "pub_index": "第8话",
         "pub_time": "12:00",
         "bilibili_season_id": 84438,
         "is_nsfw": false
@@ -687,7 +687,7 @@
         "air_weekday": 5,
         "source": "bilibili",
         "bgm_matched": true,
-        "pub_index": "第86话",
+        "pub_index": "第87话",
         "pub_time": "18:00",
         "bilibili_season_id": 96881,
         "is_nsfw": false
@@ -2698,6 +2698,26 @@
           "score": 7.3
         },
         "eps": 52,
+        "air_weekday": 7,
+        "source": "bilibili",
+        "bgm_matched": true,
+        "pub_index": "",
+        "pub_time": "",
+        "bilibili_season_id": 0,
+        "is_nsfw": false
+      },
+      {
+        "id": 712000,
+        "name": "牧神记 伍",
+        "name_cn": "牧神记5",
+        "images": {
+          "large": "https://lain.bgm.tv/pic/cover/l/da/c8/712000_U6uYG.jpg",
+          "common": "https://lain.bgm.tv/r/400/pic/cover/l/da/c8/712000_U6uYG.jpg"
+        },
+        "rating": {
+          "score": 6.3
+        },
+        "eps": 26,
         "air_weekday": 7,
         "source": "bilibili",
         "bgm_matched": true,
