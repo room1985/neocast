@@ -133,7 +133,7 @@
         "air_weekday": 3,
         "source": "bilibili",
         "bgm_matched": true,
-        "pub_index": "即将更新 第1话~第2话",
+        "pub_index": "第1话~第2话",
         "pub_time": "11:00",
         "bilibili_season_id": 306531,
         "is_nsfw": false
@@ -153,7 +153,7 @@
         "air_weekday": 3,
         "source": "bilibili",
         "bgm_matched": true,
-        "pub_index": "即将更新 第3话",
+        "pub_index": "第3话",
         "pub_time": "11:00",
         "bilibili_season_id": 358613,
         "is_nsfw": false
@@ -1093,26 +1093,6 @@
         "is_nsfw": true
       },
       {
-        "id": 10185506,
-        "name": "野々原柚花のヒミツのハイシン",
-        "name_cn": "野々原柚花のヒミツのハイシン",
-        "images": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185506-e6BT2M2TFz3i.png",
-          "common": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx185506-e6BT2M2TFz3i.png"
-        },
-        "rating": {
-          "score": 6.8
-        },
-        "eps": 0,
-        "air_weekday": 5,
-        "source": "anilist",
-        "bgm_matched": false,
-        "pub_index": "",
-        "pub_time": "",
-        "bilibili_season_id": 0,
-        "is_nsfw": true
-      },
-      {
         "id": 10178445,
         "name": "ボクの理想の異世界生活",
         "name_cn": "ボクの理想の異世界生活",
@@ -1122,26 +1102,6 @@
         },
         "rating": {
           "score": 6.8
-        },
-        "eps": 0,
-        "air_weekday": 5,
-        "source": "anilist",
-        "bgm_matched": false,
-        "pub_index": "",
-        "pub_time": "",
-        "bilibili_season_id": 0,
-        "is_nsfw": true
-      },
-      {
-        "id": 10172218,
-        "name": "夢見ル乙女",
-        "name_cn": "夢見ル乙女",
-        "images": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx172218-r6MOczPWLoif.png",
-          "common": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx172218-r6MOczPWLoif.png"
-        },
-        "rating": {
-          "score": 6.4
         },
         "eps": 0,
         "air_weekday": 5,
@@ -1213,46 +1173,6 @@
         "is_nsfw": true
       },
       {
-        "id": 10191452,
-        "name": "淫モラル・ゲームマスター THE ANIMATION",
-        "name_cn": "淫モラル・ゲームマスター THE ANIMATION",
-        "images": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx191452-5303uC2Sntze.png",
-          "common": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx191452-5303uC2Sntze.png"
-        },
-        "rating": {
-          "score": 6.2
-        },
-        "eps": 0,
-        "air_weekday": 5,
-        "source": "anilist",
-        "bgm_matched": false,
-        "pub_index": "",
-        "pub_time": "",
-        "bilibili_season_id": 0,
-        "is_nsfw": true
-      },
-      {
-        "id": 10185001,
-        "name": "知らないこと知りたいの？ The Animation",
-        "name_cn": "知らないこと知りたいの？ The Animation",
-        "images": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx185001-ueqGXlmN8iVe.png",
-          "common": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx185001-ueqGXlmN8iVe.png"
-        },
-        "rating": {
-          "score": 6.6
-        },
-        "eps": 0,
-        "air_weekday": 5,
-        "source": "anilist",
-        "bgm_matched": false,
-        "pub_index": "",
-        "pub_time": "",
-        "bilibili_season_id": 0,
-        "is_nsfw": true
-      },
-      {
         "id": 10186058,
         "name": "黒ギャルアラカルト",
         "name_cn": "黒ギャルアラカルト",
@@ -1302,26 +1222,6 @@
         },
         "rating": {
           "score": 7.2
-        },
-        "eps": 0,
-        "air_weekday": 5,
-        "source": "anilist",
-        "bgm_matched": false,
-        "pub_index": "",
-        "pub_time": "",
-        "bilibili_season_id": 0,
-        "is_nsfw": true
-      },
-      {
-        "id": 10180704,
-        "name": "エルフに淫紋を付ける本 The Animation",
-        "name_cn": "エルフに淫紋を付ける本 The Animation",
-        "images": {
-          "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx180704-ptQ5F6nRh6IZ.png",
-          "common": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx180704-ptQ5F6nRh6IZ.png"
-        },
-        "rating": {
-          "score": 6.2
         },
         "eps": 0,
         "air_weekday": 5,
