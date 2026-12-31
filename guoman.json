@@ -294,13 +294,13 @@
           "common": "http://lain.bgm.tv/pic/cover/c/a5/4a/461585_Wwei9.jpg"
         },
         "rating": {
-          "score": 5.9
+          "score": 6.1
         },
         "eps": 26,
         "air_weekday": 4,
         "source": "bilibili",
         "bgm_matched": true,
-        "pub_index": "即将更新 第4话",
+        "pub_index": "第4话",
         "pub_time": "11:00",
         "bilibili_season_id": 118958,
         "is_nsfw": false
